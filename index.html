@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        color: #1c7a50;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background-color: black;
+      }
+      .heading {
+        margin-top: 4rem;
+      }
+      #first {
+        font-size: 3rem;
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-style: normal;
+        display: flex;
+        justify-content: center;
+      }
+      #second {
+        display: flex;
+        justify-content: center;
+        font-size: 1.2rem;
+        font-weight: 600;
+        font-style: normal;
+        color: rgba(255, 255, 255, 0.724);
+      }
+
+      .all {
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+      }
+      .topic {
+        position: relative;
+        top: 3rem;
+        background-color: rgba(71, 67, 67, 0.475);
+        border-radius: 1rem;
+        width: 23vw;
+        height: 93vh;
+        transition: 0.3s ease-in-out;
+      }
+      .topic:hover {
+        box-shadow: 0 0 30px #1c7a50;
+        transform: scale(1.05);
+        cursor: pointer;
+      }
+      #icon {
+        display: flex;
+        justify-content: center;
+        margin-top: 3rem;
+        font-size: 2rem;
+      }
+      .shape {
+        width: 70px;
+        height: 70px;
+        background-color: #1c7a5044;
+        position: relative;
+        bottom: 3.2rem;
+        left: 8.8rem;
+        border-radius: 50%;
+      }
+      .title1 {
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+      }
+      .title1 span {
+        display: block;
+      }
+      .price {
+        display: flex;
+        justify-content: center;
+        position: relative;
+        bottom: 5rem;
+      }
+      h1 {
+        color: rgba(255, 255, 255, 0.724);
+        font-weight: 800;
+        position: relative;
+        bottom: 4rem;
+      }
+      .amount {
+        font-size: 4rem;
+        font-weight: 600;
+      }
+      .month {
+        position: relative;
+        top: 2.8rem;
+        font-weight: 600;
+      }
+      .distinction {
+        position: relative;
+        bottom: 4.5rem;
+        font-weight: 600;
+      }
+      hr {
+        border: 1px solid #14452f92;
+        position: relative;
+        bottom: 3.5rem;
+      }
+      .benefit {
+        position: relative;
+        bottom: 3.5rem;
+        left: 2rem;
+      }
+      .benefit h4 {
+        color: rgba(255, 255, 255, 0.724);
+      }
+      #check {
+        position: relative;
+        top: 0.4rem;
+        right: 0.3rem;
+        font-weight: 900;
+      }
+      button {
+        border: none;
+        position: relative;
+        bottom: 3rem;
+        left: 6rem;
+        width: 10rem;
+        height: 2.5rem;
+        border-radius: 10px;
+        font-size: 1rem;
+        font-weight: 900;
+        color: rgb(28, 27, 27);
+        background-color: #1c7a50;
+        transition: 0.3s (ease-in-out);
+      }
+      button:active {
+        transform: translateY(3px);
+      }
+      button:hover {
+        background-color: #14452f;
+        color: rgba(240, 248, 255, 0.792);
+        box-shadow: 0 5px 10px #1c7a50;
+      }
+      .comment {
+        position: relative;
+        left: 23.5vw;
+        margin-top: 6rem;
+        width: 50vw;
+        height: 11rem;
+        background-color: rgba(71, 67, 67, 0.475);
+        border-radius: 20px;
+        border: 2px solid transparent;
+        transition: 0.3s;
+      }
+      .comment:hover {
+        transform: scale(1.05);
+        border: 2px solid #1c7a50;
+        cursor: pointer;
+      }
+      .comment h4 {
+        color: rgba(255, 255, 255, 0.724);
+        padding: 0 2rem;
+        padding-bottom: 1rem;
+        margin-bottom: 5rem;
+        line-height: 1.5rem;
+      }
+      .comment img {
+        border-radius: 50%;
+        position: relative;
+        bottom: 5rem;
+        left: 2rem;
+        border: 2px solid #1c7a50;
+      }
+      .name {
+        position: relative;
+        left: 7.5rem;
+        bottom: 9.8rem;
+        color: rgba(255, 255, 255, 0.804);
+        font-size: 1.5rem;
+        font-weight: 600;
+      }
+      .designation {
+        position: relative;
+        left: 7.5rem;
+        bottom: 9rem;
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+
+      /* Responsive layout */
+      @media (max-width: 1200px) {
+        .all {
+          flex-wrap: wrap;
+        }
+        .topic {
+          width: 28vw;
+        }
+        .shape {
+          position: relative;
+          left: 7.2rem;
+        }
+        .amount {
+          font-size: 3rem;
+        }
+        .month {
+          position: relative;
+          top: 1.9rem;
+        }
+        .distinction {
+          font-weight: 500;
+        }
+        button {
+          position: relative;
+          left: 5.5rem;
+        }
+        .com {
+          font-size: 15px;
+        }
+      }
+      @media (max-width: 768px) {
+        .all {
+          gap: 2rem;
+        }
+        .topic {
+          width: 43vw;
+        }
+        .comment {
+          width: 80vw;
+          left: 4rem;
+        }
+      }
+      @media (max-width: 480px) {
+        .all {
+          gap: 3rem;
+        }
+        .topic {
+          width: 80vw;
+        }
+        .shape {
+          position: relative;
+          left: 9.7rem;
+        }
+        .amount {
+          font-size: 4rem;
+        }
+        .month {
+          position: relative;
+          top: 2.8rem;
+        }
+        .distinction {
+          font-weight: 600;
+        }
+        button {
+          position: relative;
+          left: 7rem;
+        }
+        .comment {
+          width: 80vw;
+          height: 30vh;
+          left: 2rem;
+          /* font-size: 15px; */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="heading">
+      <span id="first">Choose Your Plan</span>
+      <span id="second">Select the perfect pricing plan for needs</span>
+      <br />
+    </div>
+    <div class="all">
+      <div class="topic">
+        <span id="icon" class="material-symbols-outlined">rocket_launch</span>
+        <div class="shape"></div>
+        <div class="title1">
+          <h1>Basic</h1>
+          <div class="price">
+            <span class="amount">$9 </span>
+            <span class="month">/month</span>
+          </div>
+          <span class="distinction"
+            >Designed for personal use and starters</span
+          >
+        </div>
+        <hr />
+        <div class="benefit">
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span>5
+            Projects
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >20GB Storage
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Basic Support
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Email Notification
+          </h4>
+          <h4 style="color: rgba(255, 255, 255, 0.55)">
+            <span
+              id="check"
+              class="material-symbols-outlined"
+              style="color: rgba(255, 0, 0, 0.639)"
+            >
+              close </span
+            >Advanced Analytics
+          </h4>
+          <h4 style="color: rgba(255, 255, 255, 0.55)">
+            <span
+              id="check"
+              class="material-symbols-outlined"
+              style="color: rgba(255, 0, 0, 0.639)"
+              >close</span
+            >Custom Domain
+          </h4>
+        </div>
+        <a href="#"><button>Get Started</button></a>
+      </div>
+
+      <div class="topic">
+        <span id="icon" class="material-symbols-outlined">diamond</span>
+        <div class="shape"></div>
+        <div class="title1">
+          <h1>Pro</h1>
+          <div class="price">
+            <span class="amount">$29 </span>
+            <span class="month">/month</span>
+          </div>
+          <span class="distinction"
+            >Advanced features for growing projects</span
+          >
+        </div>
+        <hr />
+        <div class="benefit">
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span>5
+            Projects
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >20GB Storage
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Basic Support
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Email Notification
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Advanced Analytics
+          </h4>
+          <h4 style="color: rgba(255, 255, 255, 0.55)">
+            <span
+              id="check"
+              class="material-symbols-outlined"
+              style="color: rgba(255, 0, 0, 0.639)"
+              >close</span
+            >Custom Domain
+          </h4>
+        </div>
+        <a href="#"><button>Get Started</button></a>
+      </div>
+
+      <div class="topic">
+        <span id="icon" class="material-symbols-outlined">apartment</span>
+        <div class="shape"></div>
+        <div class="title1">
+          <h1>Enterprice</h1>
+          <div class="price">
+            <span class="amount">$69 </span>
+            <span class="month">/month</span>
+          </div>
+          <span class="distinction">Powerful tools for big companies</span>
+        </div>
+        <hr />
+        <div class="benefit">
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span>5
+            Projects
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >20GB Storage
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Basic Support
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Email Notification
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined"> check </span
+            >Advanced Analytics
+          </h4>
+          <h4>
+            <span id="check" class="material-symbols-outlined">check</span
+            >Custom Domain
+          </h4>
+        </div>
+        <a href="#"><button>Get Started</button></a>
+      </div>
+    </div>
+    <div class="comment">
+      <h4 class="com">
+        Swiching to this service was onee of the best decisions we've made. the
+        pricing is transparent and the features are exactly what we needed.
+      </h4>
+      <img src="./Image/img.png" alt="image" width="70px" height="70px" />
+      <div class="name">Iland Maimom</div>
+      <div class="designation">Web Developer</div>
+    </div>
+  </body>
+</html>
