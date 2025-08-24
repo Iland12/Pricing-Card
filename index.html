@@ -151,6 +151,7 @@
         background-color: #14452f;
         color: rgba(240, 248, 255, 0.792);
         box-shadow: 0 5px 10px #1c7a50;
+        cursor: pointer;
       }
       .comment {
         position: relative;
@@ -270,6 +271,34 @@
           height: 30vh;
           left: 2rem;
           /* font-size: 15px; */
+        }
+      }
+      @media (max-width: 390px) {
+        html,
+        .body {
+          overflow-x: hidden;
+        }
+        #first {
+          font-size: 2rem;
+        }
+        #second {
+          font-size: 1rem;
+        }
+        .shape {
+          position: relative;
+          left: 8.2rem;
+        }
+        .topic {
+          width: 85vw;
+        }
+        button {
+          position: relative;
+          left: 5.4rem;
+        }
+        .comment {
+          width: 83.2vw;
+          height: 35vh;
+          left: 1rem;
         }
       }
     </style>
